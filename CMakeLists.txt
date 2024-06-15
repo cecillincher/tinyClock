@@ -12,4 +12,11 @@ qt_add_executable(tinyClock
     tinyClock.cpp
 )
 
+set_target_properties(tinyClock PROPERTIES
+    WIN32_EXECUTABLE ON
+)
+
+target_link_libraries(tinyClock -luser32 -lgdi32 -lopengl32 -lkernel32)
+target_link_libraries(tinyClock -ldl)
+target_link_libraries(tinyClock -static-libgcc -static-libstdc++)
 target_link_libraries(tinyClock PRIVATE Qt6::Core)
