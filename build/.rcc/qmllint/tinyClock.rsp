@@ -1,0 +1,11 @@
+--bare
+-I
+/home/clincher/vscode-workspace/tinyClock/build
+-I
+/usr/lib64/qt6/qml
+--resource
+/home/clincher/vscode-workspace/tinyClock/build/.qt/rcc/qmake_ClockDashboard.qrc
+--resource
+/home/clincher/vscode-workspace/tinyClock/build/.qt/rcc/tinyClock_raw_qml_0.qrc
+/home/clincher/vscode-workspace/tinyClock/qml/main.qml
+/home/clincher/vscode-workspace/tinyClock/qml/ClockPanel.qml

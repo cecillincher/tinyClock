@@ -1,0 +1,31 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 0,
+                            "column": 27,
+                            "durationMicroseconds": 72,
+                            "functionName": "centerIn",
+                            "line": 15,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 23,
+                            "durationMicroseconds": 0,
+                            "functionName": "fill",
+                            "line": 18,
+                            "message": "Could not find property \"fill\"."
+                        }
+                    ],
+                    "filePath": "/home/clincher/vscode-workspace/tinyClock/qml/main.qml"
+                }
+            ],
+            "moduleId": "ClockDashboard(tinyClock)"
+        }
+    ]
+}

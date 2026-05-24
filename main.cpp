@@ -3,6 +3,9 @@
 #include <QQmlContext>
 #include <QTimer>
 #include <QDateTime>
+#include "Clock3DItem.h"
+#include <QtQml>
+
 
 class ClockData : public QObject
 {
@@ -39,7 +42,10 @@ int main(int argc, char *argv[])
 
     ClockData clock;
 
+    qmlRegisterType<Clock3DItem>("Clock3D", 1, 0, "Clock3D");
+
     QQmlApplicationEngine engine;
+    
     engine.rootContext()->setContextProperty("ClockData", &clock);
     engine.load(QUrl(QStringLiteral("qrc:/qml/main.qml")));
 

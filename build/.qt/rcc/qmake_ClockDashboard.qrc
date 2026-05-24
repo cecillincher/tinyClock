@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/ClockDashboard">
+    <file alias="qmldir">/home/clincher/vscode-workspace/tinyClock/build/ClockDashboard/qmldir</file>
+  </qresource>
+</RCC>
+

@@ -1,0 +1,18 @@
+{
+    "classes": [
+        {
+            "className": "Clock3DItem",
+            "lineNumber": 11,
+            "object": true,
+            "qualifiedClassName": "Clock3DItem",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QQuickFramebufferObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "Clock3DItem.h",
+    "outputRevision": 69
+}

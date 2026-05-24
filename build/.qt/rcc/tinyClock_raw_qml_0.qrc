@@ -1,0 +1,7 @@
+<RCC>
+  <qresource prefix="/ClockDashboard/">
+    <file alias="qml/main.qml">/home/clincher/vscode-workspace/tinyClock/qml/main.qml</file>
+    <file alias="qml/ClockPanel.qml">/home/clincher/vscode-workspace/tinyClock/qml/ClockPanel.qml</file>
+  </qresource>
+</RCC>
+

@@ -1,0 +1,31 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 15,
+                            "durationMicroseconds": 270,
+                            "functionName": "text",
+                            "line": 14,
+                            "message": "Cannot access value for name ClockData"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 27,
+                            "durationMicroseconds": 87,
+                            "functionName": "centerIn",
+                            "line": 15,
+                            "message": ""
+                        }
+                    ],
+                    "filePath": "/home/clincher/vscode-workspace/tinyClock/qml/ClockPanel.qml"
+                }
+            ],
+            "moduleId": "ClockDashboard(tinyClock)"
+        }
+    ]
+}

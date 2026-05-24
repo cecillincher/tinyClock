@@ -1,6 +1,8 @@
 import QtQuick 2.15
 import QtQuick.Controls 2.15
 import ClockDashboard 1.0
+import Clock3D 1.0
+
 
 ApplicationWindow {
     id: window
@@ -12,4 +14,5 @@ ApplicationWindow {
     ClockPanel {
         anchors.centerIn: parent
     }
+  
 }
