@@ -9,7 +9,17 @@ ApplicationWindow {
     visible: true
     width: 480
     height: 320
-    title: qsTr("SBC Clock Dashboard")
+    title: qsTr("tinyClock")
+
+      // NEW: Add a grid layout
+    GridLayout {
+        rows: 2
+        columns: 2
+        anchors.fill: parent
+        anchors.margins: 10
+        
+        // Grid items (panels) will go here
+    }
 
     ClockPanel {
         anchors.centerIn: parent
