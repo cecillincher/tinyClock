@@ -29,7 +29,8 @@ Rectangle {
     Text {
         id: clockText
         //text: ClockData.currentTime
-        text: "Hello from ClockPanel!"
+        //text: "Hello from ClockPanel!"
+        text: clockBridge.currentTime
         anchors.centerIn: parent
         font.pixelSize: 48
         color: "black"

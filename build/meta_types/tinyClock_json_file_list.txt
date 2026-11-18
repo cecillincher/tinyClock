@@ -1,2 +1,2 @@
-/home/clincher/vscode-workspace/tinyClock/build/tinyClock_autogen/include/../EWIEGA46WW/moc_Clock3DItem.cpp.json
-/home/clincher/vscode-workspace/tinyClock/build/tinyClock_autogen/include/main.moc.json
+/Users/shawngiannattasio/Documents/vscode-workspace/tinyClock/build/tinyClock_autogen/include/../EWIEGA46WW/moc_Clock3DItem.cpp.json
+/Users/shawngiannattasio/Documents/vscode-workspace/tinyClock/build/tinyClock_autogen/include/main.moc.json

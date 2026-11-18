@@ -8,28 +8,28 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/clincher/vscode-workspace/tinyClock/Clock3DItem.cpp" "CMakeFiles/tinyClock.dir/Clock3DItem.cpp.o" "gcc" "CMakeFiles/tinyClock.dir/Clock3DItem.cpp.o.d"
-  "/home/clincher/vscode-workspace/tinyClock/build/.qt/rcc/qrc_qmake_ClockDashboard.cpp" "CMakeFiles/tinyClock.dir/build/.qt/rcc/qrc_qmake_ClockDashboard.cpp.o" "gcc" "CMakeFiles/tinyClock.dir/build/.qt/rcc/qrc_qmake_ClockDashboard.cpp.o.d"
-  "/home/clincher/vscode-workspace/tinyClock/build/.qt/rcc/qrc_tinyClock_raw_qml_0.cpp" "CMakeFiles/tinyClock.dir/build/.qt/rcc/qrc_tinyClock_raw_qml_0.cpp.o" "gcc" "CMakeFiles/tinyClock.dir/build/.qt/rcc/qrc_tinyClock_raw_qml_0.cpp.o.d"
-  "/home/clincher/vscode-workspace/tinyClock/build/.rcc/qmlcache/tinyClock_qml_ClockData_qml.cpp" "CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qml_ClockData_qml.cpp.o" "gcc" "CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qml_ClockData_qml.cpp.o.d"
-  "/home/clincher/vscode-workspace/tinyClock/build/.rcc/qmlcache/tinyClock_qml_ClockPanel_qml.cpp" "CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qml_ClockPanel_qml.cpp.o" "gcc" "CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qml_ClockPanel_qml.cpp.o.d"
-  "/home/clincher/vscode-workspace/tinyClock/build/.rcc/qmlcache/tinyClock_qml_GridContainer_qml.cpp" "CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qml_GridContainer_qml.cpp.o" "gcc" "CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qml_GridContainer_qml.cpp.o.d"
-  "/home/clincher/vscode-workspace/tinyClock/build/.rcc/qmlcache/tinyClock_qml_main_qml.cpp" "CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qml_main_qml.cpp.o" "gcc" "CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qml_main_qml.cpp.o.d"
-  "/home/clincher/vscode-workspace/tinyClock/build/.rcc/qmlcache/tinyClock_qmlcache_loader.cpp" "CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qmlcache_loader.cpp.o" "gcc" "CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qmlcache_loader.cpp.o.d"
-  "/home/clincher/vscode-workspace/tinyClock/main.cpp" "CMakeFiles/tinyClock.dir/main.cpp.o" "gcc" "CMakeFiles/tinyClock.dir/main.cpp.o.d"
-  "/home/clincher/vscode-workspace/tinyClock/build/tinyClock_autogen/EWIEGA46WW/qrc_qml.cpp" "CMakeFiles/tinyClock.dir/tinyClock_autogen/EWIEGA46WW/qrc_qml.cpp.o" "gcc" "CMakeFiles/tinyClock.dir/tinyClock_autogen/EWIEGA46WW/qrc_qml.cpp.o.d"
-  "/home/clincher/vscode-workspace/tinyClock/build/tinyClock_autogen/mocs_compilation.cpp" "CMakeFiles/tinyClock.dir/tinyClock_autogen/mocs_compilation.cpp.o" "gcc" "CMakeFiles/tinyClock.dir/tinyClock_autogen/mocs_compilation.cpp.o.d"
-  "/home/clincher/vscode-workspace/tinyClock/build/tinyclock_qmltyperegistrations.cpp" "CMakeFiles/tinyClock.dir/tinyclock_qmltyperegistrations.cpp.o" "gcc" "CMakeFiles/tinyClock.dir/tinyclock_qmltyperegistrations.cpp.o.d"
-  "" "tinyClock" "gcc" "CMakeFiles/tinyClock.dir/link.d"
+  "/Users/shawngiannattasio/Documents/vscode-workspace/tinyClock/Clock3DItem.cpp" "CMakeFiles/tinyClock.dir/Clock3DItem.cpp.o" "gcc" "CMakeFiles/tinyClock.dir/Clock3DItem.cpp.o.d"
+  "/Users/shawngiannattasio/Documents/vscode-workspace/tinyClock/UIClock.cpp" "CMakeFiles/tinyClock.dir/UIClock.cpp.o" "gcc" "CMakeFiles/tinyClock.dir/UIClock.cpp.o.d"
+  "/Users/shawngiannattasio/Documents/vscode-workspace/tinyClock/build/.qt/rcc/qrc_qmake_ClockDashboard.cpp" "CMakeFiles/tinyClock.dir/build/.qt/rcc/qrc_qmake_ClockDashboard.cpp.o" "gcc" "CMakeFiles/tinyClock.dir/build/.qt/rcc/qrc_qmake_ClockDashboard.cpp.o.d"
+  "/Users/shawngiannattasio/Documents/vscode-workspace/tinyClock/build/.qt/rcc/qrc_tinyClock_raw_qml_0.cpp" "CMakeFiles/tinyClock.dir/build/.qt/rcc/qrc_tinyClock_raw_qml_0.cpp.o" "gcc" "CMakeFiles/tinyClock.dir/build/.qt/rcc/qrc_tinyClock_raw_qml_0.cpp.o.d"
+  "/Users/shawngiannattasio/Documents/vscode-workspace/tinyClock/build/.rcc/qmlcache/tinyClock_qml_ClockData_qml.cpp" "CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qml_ClockData_qml.cpp.o" "gcc" "CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qml_ClockData_qml.cpp.o.d"
+  "/Users/shawngiannattasio/Documents/vscode-workspace/tinyClock/build/.rcc/qmlcache/tinyClock_qml_ClockPanel_qml.cpp" "CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qml_ClockPanel_qml.cpp.o" "gcc" "CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qml_ClockPanel_qml.cpp.o.d"
+  "/Users/shawngiannattasio/Documents/vscode-workspace/tinyClock/build/.rcc/qmlcache/tinyClock_qml_GridContainer_qml.cpp" "CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qml_GridContainer_qml.cpp.o" "gcc" "CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qml_GridContainer_qml.cpp.o.d"
+  "/Users/shawngiannattasio/Documents/vscode-workspace/tinyClock/build/.rcc/qmlcache/tinyClock_qml_main_qml.cpp" "CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qml_main_qml.cpp.o" "gcc" "CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qml_main_qml.cpp.o.d"
+  "/Users/shawngiannattasio/Documents/vscode-workspace/tinyClock/build/.rcc/qmlcache/tinyClock_qmlcache_loader.cpp" "CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qmlcache_loader.cpp.o" "gcc" "CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qmlcache_loader.cpp.o.d"
+  "/Users/shawngiannattasio/Documents/vscode-workspace/tinyClock/main.cpp" "CMakeFiles/tinyClock.dir/main.cpp.o" "gcc" "CMakeFiles/tinyClock.dir/main.cpp.o.d"
+  "/Users/shawngiannattasio/Documents/vscode-workspace/tinyClock/build/tinyClock_autogen/EWIEGA46WW/qrc_qml.cpp" "CMakeFiles/tinyClock.dir/tinyClock_autogen/EWIEGA46WW/qrc_qml.cpp.o" "gcc" "CMakeFiles/tinyClock.dir/tinyClock_autogen/EWIEGA46WW/qrc_qml.cpp.o.d"
+  "/Users/shawngiannattasio/Documents/vscode-workspace/tinyClock/build/tinyClock_autogen/mocs_compilation.cpp" "CMakeFiles/tinyClock.dir/tinyClock_autogen/mocs_compilation.cpp.o" "gcc" "CMakeFiles/tinyClock.dir/tinyClock_autogen/mocs_compilation.cpp.o.d"
+  "/Users/shawngiannattasio/Documents/vscode-workspace/tinyClock/build/tinyclock_qmltyperegistrations.cpp" "CMakeFiles/tinyClock.dir/tinyclock_qmltyperegistrations.cpp.o" "gcc" "CMakeFiles/tinyClock.dir/tinyclock_qmltyperegistrations.cpp.o.d"
   )
 
 # Pairs of files generated by the same build rule.
 set(CMAKE_MULTIPLE_OUTPUT_PAIRS
-  "/home/clincher/vscode-workspace/tinyClock/build/.rcc/qmlcache/tinyClock_qml_ClockData_qml.cpp.aotstats" "/home/clincher/vscode-workspace/tinyClock/build/.rcc/qmlcache/tinyClock_qml_ClockData_qml.cpp"
-  "/home/clincher/vscode-workspace/tinyClock/build/.rcc/qmlcache/tinyClock_qml_ClockPanel_qml.cpp.aotstats" "/home/clincher/vscode-workspace/tinyClock/build/.rcc/qmlcache/tinyClock_qml_ClockPanel_qml.cpp"
-  "/home/clincher/vscode-workspace/tinyClock/build/.rcc/qmlcache/tinyClock_qml_GridContainer_qml.cpp.aotstats" "/home/clincher/vscode-workspace/tinyClock/build/.rcc/qmlcache/tinyClock_qml_GridContainer_qml.cpp"
-  "/home/clincher/vscode-workspace/tinyClock/build/.rcc/qmlcache/tinyClock_qml_main_qml.cpp.aotstats" "/home/clincher/vscode-workspace/tinyClock/build/.rcc/qmlcache/tinyClock_qml_main_qml.cpp"
-  "/home/clincher/vscode-workspace/tinyClock/build/ClockDashboard/tinyClock.qmltypes" "/home/clincher/vscode-workspace/tinyClock/build/tinyclock_qmltyperegistrations.cpp"
+  "/Users/shawngiannattasio/Documents/vscode-workspace/tinyClock/build/.rcc/qmlcache/tinyClock_qml_ClockData_qml.cpp.aotstats" "/Users/shawngiannattasio/Documents/vscode-workspace/tinyClock/build/.rcc/qmlcache/tinyClock_qml_ClockData_qml.cpp"
+  "/Users/shawngiannattasio/Documents/vscode-workspace/tinyClock/build/.rcc/qmlcache/tinyClock_qml_ClockPanel_qml.cpp.aotstats" "/Users/shawngiannattasio/Documents/vscode-workspace/tinyClock/build/.rcc/qmlcache/tinyClock_qml_ClockPanel_qml.cpp"
+  "/Users/shawngiannattasio/Documents/vscode-workspace/tinyClock/build/.rcc/qmlcache/tinyClock_qml_GridContainer_qml.cpp.aotstats" "/Users/shawngiannattasio/Documents/vscode-workspace/tinyClock/build/.rcc/qmlcache/tinyClock_qml_GridContainer_qml.cpp"
+  "/Users/shawngiannattasio/Documents/vscode-workspace/tinyClock/build/.rcc/qmlcache/tinyClock_qml_main_qml.cpp.aotstats" "/Users/shawngiannattasio/Documents/vscode-workspace/tinyClock/build/.rcc/qmlcache/tinyClock_qml_main_qml.cpp"
+  "/Users/shawngiannattasio/Documents/vscode-workspace/tinyClock/build/ClockDashboard/tinyClock.qmltypes" "/Users/shawngiannattasio/Documents/vscode-workspace/tinyClock/build/tinyclock_qmltyperegistrations.cpp"
   )
 
 

@@ -1,6 +1,6 @@
 <RCC>
   <qresource prefix="/">
-    <file alias="/ClockDashboard">/home/clincher/vscode-workspace/tinyClock/build/ClockDashboard</file>
+    <file alias="/ClockDashboard">/Users/shawngiannattasio/Documents/vscode-workspace/tinyClock/build/ClockDashboard</file>
 
   </qresource>
 </RCC>

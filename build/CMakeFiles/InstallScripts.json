@@ -1,7 +1,7 @@
 {
 	"InstallScripts" : 
 	[
-		"/home/clincher/vscode-workspace/tinyClock/build/cmake_install.cmake"
+		"/Users/shawngiannattasio/Documents/vscode-workspace/tinyClock/build/cmake_install.cmake"
 	],
 	"Parallel" : false
 }

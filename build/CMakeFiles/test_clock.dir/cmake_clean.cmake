@@ -1,5 +1,4 @@
 file(REMOVE_RECURSE
-  "CMakeFiles/test_clock.dir/link.d"
   "CMakeFiles/test_clock_autogen.dir/AutogenUsed.txt"
   "CMakeFiles/test_clock_autogen.dir/ParseCache.txt"
   "test_clock_autogen"

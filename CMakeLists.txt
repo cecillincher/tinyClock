@@ -16,6 +16,7 @@ qt_add_executable(${EXECUTABLE_NAME}
     main.cpp
     qml.qrc
     Clock3DItem.cpp
+    UIClock.cpp
 )
 qt_add_qml_module(${EXECUTABLE_NAME}
     URI ClockDashboard

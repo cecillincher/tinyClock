@@ -8,10 +8,9 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/clincher/vscode-workspace/tinyClock/UIClock.cpp" "CMakeFiles/test_clock.dir/UIClock.cpp.o" "gcc" "CMakeFiles/test_clock.dir/UIClock.cpp.o.d"
-  "/home/clincher/vscode-workspace/tinyClock/test_clock.cpp" "CMakeFiles/test_clock.dir/test_clock.cpp.o" "gcc" "CMakeFiles/test_clock.dir/test_clock.cpp.o.d"
-  "/home/clincher/vscode-workspace/tinyClock/build/test_clock_autogen/mocs_compilation.cpp" "CMakeFiles/test_clock.dir/test_clock_autogen/mocs_compilation.cpp.o" "gcc" "CMakeFiles/test_clock.dir/test_clock_autogen/mocs_compilation.cpp.o.d"
-  "" "test_clock" "gcc" "CMakeFiles/test_clock.dir/link.d"
+  "/Users/shawngiannattasio/Documents/vscode-workspace/tinyClock/UIClock.cpp" "CMakeFiles/test_clock.dir/UIClock.cpp.o" "gcc" "CMakeFiles/test_clock.dir/UIClock.cpp.o.d"
+  "/Users/shawngiannattasio/Documents/vscode-workspace/tinyClock/test_clock.cpp" "CMakeFiles/test_clock.dir/test_clock.cpp.o" "gcc" "CMakeFiles/test_clock.dir/test_clock.cpp.o.d"
+  "/Users/shawngiannattasio/Documents/vscode-workspace/tinyClock/build/test_clock_autogen/mocs_compilation.cpp" "CMakeFiles/test_clock.dir/test_clock_autogen/mocs_compilation.cpp.o" "gcc" "CMakeFiles/test_clock.dir/test_clock_autogen/mocs_compilation.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

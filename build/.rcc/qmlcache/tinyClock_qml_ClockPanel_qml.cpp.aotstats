@@ -6,11 +6,19 @@
                 {
                     "entries": [
                         {
+                            "codegenResult": 2,
+                            "column": 15,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 33,
+                            "message": "Cannot access value for name clockBridge"
+                        },
+                        {
                             "codegenResult": 0,
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 33,
+                            "line": 34,
                             "message": ""
                         },
                         {
@@ -18,11 +26,11 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "onCompleted",
-                            "line": 38,
+                            "line": 39,
                             "message": ""
                         }
                     ],
-                    "filePath": "/home/clincher/vscode-workspace/tinyClock/qml/ClockPanel.qml"
+                    "filePath": "/Users/shawngiannattasio/Documents/vscode-workspace/tinyClock/qml/ClockPanel.qml"
                 }
             ],
             "moduleId": "ClockDashboard(tinyClock)"

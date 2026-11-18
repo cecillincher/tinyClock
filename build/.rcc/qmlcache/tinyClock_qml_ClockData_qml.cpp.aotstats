@@ -14,7 +14,7 @@
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         }
                     ],
-                    "filePath": "/home/clincher/vscode-workspace/tinyClock/qml/ClockData.qml"
+                    "filePath": "/Users/shawngiannattasio/Documents/vscode-workspace/tinyClock/qml/ClockData.qml"
                 }
             ],
             "moduleId": "ClockDashboard(tinyClock)"
