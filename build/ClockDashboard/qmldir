@@ -2,5 +2,7 @@ module ClockDashboard
 typeinfo tinyClock.qmltypes
 prefer :/ClockDashboard/
 ClockPanel 1.0 qml/ClockPanel.qml
+ClockData 1.0 qml/ClockData.qml
+GridContainer 1.0 qml/GridContainer.qml
 depends QtQuick
 

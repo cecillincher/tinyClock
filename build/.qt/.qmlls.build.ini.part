@@ -1,0 +1,3 @@
+[<SLASH>home<SLASH>clincher<SLASH>vscode-workspace<SLASH>tinyClock]
+importPaths="/home/clincher/vscode-workspace/tinyClock/build:/home/clincher/vscode-workspace/tinyClock/build/ClockDashboard:/usr/lib64/qt6/qml"
+resourceFiles="/home/clincher/vscode-workspace/tinyClock/build/.qt/rcc/qmake_ClockDashboard.qrc:/home/clincher/vscode-workspace/tinyClock/build/.qt/rcc/tinyClock_raw_qml_0.qrc"

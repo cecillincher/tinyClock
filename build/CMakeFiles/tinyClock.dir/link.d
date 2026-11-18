@@ -1,56 +1,62 @@
 tinyClock: \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/14/../../../../lib64/Scrt1.o \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/14/../../../../lib64/crti.o \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/14/crtbeginS.o \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib64/Scrt1.o \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib64/crti.o \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o \
   CMakeFiles/tinyClock.dir/tinyClock_autogen/mocs_compilation.cpp.o \
   CMakeFiles/tinyClock.dir/main.cpp.o \
   CMakeFiles/tinyClock.dir/Clock3DItem.cpp.o \
   CMakeFiles/tinyClock.dir/tinyclock_qmltyperegistrations.cpp.o \
   CMakeFiles/tinyClock.dir/build/.qt/rcc/qrc_qmake_ClockDashboard.cpp.o \
   CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qmlcache_loader.cpp.o \
-  CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qml/main_qml.cpp.o \
-  CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qml/ClockPanel_qml.cpp.o \
+  CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qml_main_qml.cpp.o \
+  CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qml_ClockPanel_qml.cpp.o \
+  CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qml_ClockData_qml.cpp.o \
+  CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qml_GridContainer_qml.cpp.o \
   CMakeFiles/tinyClock.dir/build/.qt/rcc/qrc_tinyClock_raw_qml_0.cpp.o \
   CMakeFiles/tinyClock.dir/tinyClock_autogen/EWIEGA46WW/qrc_qml.cpp.o \
-  /usr/lib64/libQt6QuickControls2.so.6.10.1 \
+  /usr/lib64/libQt6QuickControls2.so.6.11.2 \
   /usr/lib64/libassimp.so.6.0.2 \
-  /usr/lib64/libQt6Quick.so.6.10.1 \
-  /usr/lib64/libQt6OpenGL.so.6.10.1 \
-  /usr/lib64/libQt6Gui.so.6.10.1 \
+  /usr/lib64/libQt6Quick.so.6.11.2 \
+  /usr/lib64/libQt6OpenGL.so.6.11.2 \
+  /usr/lib64/libQt6Gui.so.6.11.2 \
   /usr/lib64/libGLX.so \
   /usr/lib64/libOpenGL.so \
-  /usr/lib64/libQt6Qml.so.6.10.1 \
-  /usr/lib64/libQt6Network.so.6.10.1 \
-  /usr/lib64/libQt6Core.so.6.10.1 \
+  /usr/lib64/libQt6Qml.so.6.11.2 \
+  /usr/lib64/libQt6Network.so.6.11.2 \
+  /usr/lib64/libQt6Core.so.6.11.2 \
   /usr/lib64/libz.so \
   /usr/lib64/libminizip.so \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/14/../../../../lib64/librt.a \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/14/libstdc++.so \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/14/../../../../lib64/libm.so \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/14/../../../../lib64/libm.so \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/14/../../../../lib64/libm.so \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib64/librt.a \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/libstdc++.so \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib64/libm.so \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib64/libm.so \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib64/libm.so \
   /lib64/libm.so.6 \
   /lib64/libmvec.so.1 \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/14/libgcc_s.so \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/14/libgcc_s.so \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/14/libgcc_s.so \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/14/libgcc_s.so.1 \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/14/libgcc.a \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/14/libgcc.a \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/14/../../../../lib64/libc.so \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/14/../../../../lib64/libc.so \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/14/../../../../lib64/libc.so \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc_s.so \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc_s.so \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc_s.so \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc_s.so.1 \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc.a \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc.a \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/libatomic_asneeded.so \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/libatomic_asneeded.so \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/libatomic_asneeded.so \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/libatomic.so \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib64/libc.so \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib64/libc.so \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib64/libc.so \
   /lib64/libc.so.6 \
   /usr/lib64/libc_nonshared.a \
   /lib64/ld-linux-x86-64.so.2 \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/14/libgcc_s.so \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/14/libgcc_s.so \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/14/libgcc_s.so \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/14/libgcc_s.so.1 \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/14/libgcc.a \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/14/libgcc.a \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/14/crtendS.o \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/14/../../../../lib64/crtn.o \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc_s.so \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc_s.so \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc_s.so \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc_s.so.1 \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc.a \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc.a \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib64/crtn.o \
   /usr/lib64/libQt6QuickTemplates2.so.6 \
   /lib64/ld-linux-x86-64.so.2 \
   /usr/lib64/libQt6QmlMeta.so.6 \
@@ -91,7 +97,7 @@ tinyClock: \
   /usr/lib64/libproxy/libpxbackend-1.0.so \
   /usr/lib64/libgobject-2.0.so.0 \
   /usr/lib64/libicudata.so.78 \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/15/libgomp.so.1 \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/libgomp.so.1 \
   /usr/lib64/libXau.so.6 \
   /usr/lib64/libXdmcp.so.6 \
   /usr/lib64/libgio-2.0.so.0 \
@@ -100,11 +106,11 @@ tinyClock: \
   /usr/lib64/libmount.so.1 \
   /usr/lib64/libblkid.so.1
 
-/usr/lib/gcc/x86_64-pc-linux-gnu/14/../../../../lib64/Scrt1.o:
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib64/Scrt1.o:
 
-/usr/lib/gcc/x86_64-pc-linux-gnu/14/../../../../lib64/crti.o:
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib64/crti.o:
 
-/usr/lib/gcc/x86_64-pc-linux-gnu/14/crtbeginS.o:
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o:
 
 CMakeFiles/tinyClock.dir/tinyClock_autogen/mocs_compilation.cpp.o:
 
@@ -118,69 +124,81 @@ CMakeFiles/tinyClock.dir/build/.qt/rcc/qrc_qmake_ClockDashboard.cpp.o:
 
 CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qmlcache_loader.cpp.o:
 
-CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qml/main_qml.cpp.o:
+CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qml_main_qml.cpp.o:
 
-CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qml/ClockPanel_qml.cpp.o:
+CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qml_ClockPanel_qml.cpp.o:
+
+CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qml_ClockData_qml.cpp.o:
+
+CMakeFiles/tinyClock.dir/build/.rcc/qmlcache/tinyClock_qml_GridContainer_qml.cpp.o:
 
 CMakeFiles/tinyClock.dir/build/.qt/rcc/qrc_tinyClock_raw_qml_0.cpp.o:
 
 CMakeFiles/tinyClock.dir/tinyClock_autogen/EWIEGA46WW/qrc_qml.cpp.o:
 
-/usr/lib64/libQt6QuickControls2.so.6.10.1:
+/usr/lib64/libQt6QuickControls2.so.6.11.2:
 
 /usr/lib64/libassimp.so.6.0.2:
 
-/usr/lib64/libQt6Quick.so.6.10.1:
+/usr/lib64/libQt6Quick.so.6.11.2:
 
-/usr/lib64/libQt6OpenGL.so.6.10.1:
+/usr/lib64/libQt6OpenGL.so.6.11.2:
 
-/usr/lib64/libQt6Gui.so.6.10.1:
+/usr/lib64/libQt6Gui.so.6.11.2:
 
 /usr/lib64/libGLX.so:
 
 /usr/lib64/libOpenGL.so:
 
-/usr/lib64/libQt6Qml.so.6.10.1:
+/usr/lib64/libQt6Qml.so.6.11.2:
 
-/usr/lib64/libQt6Network.so.6.10.1:
+/usr/lib64/libQt6Network.so.6.11.2:
 
-/usr/lib64/libQt6Core.so.6.10.1:
+/usr/lib64/libQt6Core.so.6.11.2:
 
 /usr/lib64/libz.so:
 
 /usr/lib64/libminizip.so:
 
-/usr/lib/gcc/x86_64-pc-linux-gnu/14/../../../../lib64/librt.a:
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib64/librt.a:
 
-/usr/lib/gcc/x86_64-pc-linux-gnu/14/libstdc++.so:
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/libstdc++.so:
 
-/usr/lib/gcc/x86_64-pc-linux-gnu/14/../../../../lib64/libm.so:
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib64/libm.so:
 
-/usr/lib/gcc/x86_64-pc-linux-gnu/14/../../../../lib64/libm.so:
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib64/libm.so:
 
-/usr/lib/gcc/x86_64-pc-linux-gnu/14/../../../../lib64/libm.so:
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib64/libm.so:
 
 /lib64/libm.so.6:
 
 /lib64/libmvec.so.1:
 
-/usr/lib/gcc/x86_64-pc-linux-gnu/14/libgcc_s.so:
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc_s.so:
 
-/usr/lib/gcc/x86_64-pc-linux-gnu/14/libgcc_s.so:
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc_s.so:
 
-/usr/lib/gcc/x86_64-pc-linux-gnu/14/libgcc_s.so:
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc_s.so:
 
-/usr/lib/gcc/x86_64-pc-linux-gnu/14/libgcc_s.so.1:
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc_s.so.1:
 
-/usr/lib/gcc/x86_64-pc-linux-gnu/14/libgcc.a:
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc.a:
 
-/usr/lib/gcc/x86_64-pc-linux-gnu/14/libgcc.a:
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc.a:
 
-/usr/lib/gcc/x86_64-pc-linux-gnu/14/../../../../lib64/libc.so:
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/libatomic_asneeded.so:
 
-/usr/lib/gcc/x86_64-pc-linux-gnu/14/../../../../lib64/libc.so:
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/libatomic_asneeded.so:
 
-/usr/lib/gcc/x86_64-pc-linux-gnu/14/../../../../lib64/libc.so:
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/libatomic_asneeded.so:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/libatomic.so:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib64/libc.so:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib64/libc.so:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib64/libc.so:
 
 /lib64/libc.so.6:
 
@@ -188,21 +206,21 @@ CMakeFiles/tinyClock.dir/tinyClock_autogen/EWIEGA46WW/qrc_qml.cpp.o:
 
 /lib64/ld-linux-x86-64.so.2:
 
-/usr/lib/gcc/x86_64-pc-linux-gnu/14/libgcc_s.so:
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc_s.so:
 
-/usr/lib/gcc/x86_64-pc-linux-gnu/14/libgcc_s.so:
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc_s.so:
 
-/usr/lib/gcc/x86_64-pc-linux-gnu/14/libgcc_s.so:
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc_s.so:
 
-/usr/lib/gcc/x86_64-pc-linux-gnu/14/libgcc_s.so.1:
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc_s.so.1:
 
-/usr/lib/gcc/x86_64-pc-linux-gnu/14/libgcc.a:
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc.a:
 
-/usr/lib/gcc/x86_64-pc-linux-gnu/14/libgcc.a:
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc.a:
 
-/usr/lib/gcc/x86_64-pc-linux-gnu/14/crtendS.o:
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o:
 
-/usr/lib/gcc/x86_64-pc-linux-gnu/14/../../../../lib64/crtn.o:
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/../../../../lib64/crtn.o:
 
 /usr/lib64/libQt6QuickTemplates2.so.6:
 
@@ -284,7 +302,7 @@ CMakeFiles/tinyClock.dir/tinyClock_autogen/EWIEGA46WW/qrc_qml.cpp.o:
 
 /usr/lib64/libicudata.so.78:
 
-/usr/lib/gcc/x86_64-pc-linux-gnu/15/libgomp.so.1:
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/libgomp.so.1:
 
 /usr/lib64/libXau.so.6:
 

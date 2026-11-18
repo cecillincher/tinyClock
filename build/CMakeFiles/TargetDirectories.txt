@@ -7,8 +7,11 @@
 /home/clincher/vscode-workspace/tinyClock/build/CMakeFiles/all_qmllint.dir
 /home/clincher/vscode-workspace/tinyClock/build/CMakeFiles/all_qmllint_json.dir
 /home/clincher/vscode-workspace/tinyClock/build/CMakeFiles/all_qmllint_module.dir
+/home/clincher/vscode-workspace/tinyClock/build/CMakeFiles/dump_qml_context_properties.dir
+/home/clincher/vscode-workspace/tinyClock/build/CMakeFiles/clean_qml_context_properties.dir
 /home/clincher/vscode-workspace/tinyClock/build/CMakeFiles/tinyClock_copy_qml.dir
 /home/clincher/vscode-workspace/tinyClock/build/CMakeFiles/tinyClock_copy_res.dir
+/home/clincher/vscode-workspace/tinyClock/build/CMakeFiles/test_clock.dir
 /home/clincher/vscode-workspace/tinyClock/build/CMakeFiles/generate_qmlls_build_ini_file.dir
 /home/clincher/vscode-workspace/tinyClock/build/CMakeFiles/module_tinyClock_aotstats_target.dir
 /home/clincher/vscode-workspace/tinyClock/build/CMakeFiles/all_aotstats.dir
@@ -17,3 +20,5 @@
 /home/clincher/vscode-workspace/tinyClock/build/CMakeFiles/rebuild_cache.dir
 /home/clincher/vscode-workspace/tinyClock/build/CMakeFiles/tinyClock_autogen_timestamp_deps.dir
 /home/clincher/vscode-workspace/tinyClock/build/CMakeFiles/tinyClock_autogen.dir
+/home/clincher/vscode-workspace/tinyClock/build/CMakeFiles/test_clock_autogen_timestamp_deps.dir
+/home/clincher/vscode-workspace/tinyClock/build/CMakeFiles/test_clock_autogen.dir

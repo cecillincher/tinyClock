@@ -32,12 +32,14 @@
                         "lineNumber": 13,
                         "name": "currentTime",
                         "notify": "timeChanged",
+                        "override": false,
                         "read": "currentTime",
                         "required": false,
                         "scriptable": true,
                         "stored": true,
                         "type": "QString",
-                        "user": false
+                        "user": false,
+                        "virtual": false
                     }
                 ],
                 "qualifiedClassName": "ClockData",

@@ -2,6 +2,8 @@
   <qresource prefix="/ClockDashboard/">
     <file alias="qml/main.qml">/home/clincher/vscode-workspace/tinyClock/qml/main.qml</file>
     <file alias="qml/ClockPanel.qml">/home/clincher/vscode-workspace/tinyClock/qml/ClockPanel.qml</file>
+    <file alias="qml/ClockData.qml">/home/clincher/vscode-workspace/tinyClock/qml/ClockData.qml</file>
+    <file alias="qml/GridContainer.qml">/home/clincher/vscode-workspace/tinyClock/qml/GridContainer.qml</file>
   </qresource>
 </RCC>
 

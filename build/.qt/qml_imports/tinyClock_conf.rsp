@@ -4,9 +4,9 @@
 -output-file
 /home/clincher/vscode-workspace/tinyClock/build/.qt/qml_imports/tinyClock_conf.cmake
 -importPath
-/home/clincher/vscode-workspace/tinyClock/build/ClockDashboard
--importPath
 /home/clincher/vscode-workspace/tinyClock/build
+-importPath
+/home/clincher/vscode-workspace/tinyClock/build/ClockDashboard
 -importPath
 /usr/lib64/qt6/qml
 -qrcFiles

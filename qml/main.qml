@@ -2,6 +2,7 @@ import QtQuick 2.15
 import QtQuick.Controls 2.15
 import ClockDashboard 1.0
 import Clock3D 1.0
+import QtQuick.Layouts 1.15
 
 
 ApplicationWindow {
@@ -11,7 +12,7 @@ ApplicationWindow {
     height: 320
     title: qsTr("tinyClock")
 
-      // NEW: Add a grid layout
+   /*   // NEW: Add a grid layout
     GridLayout {
         rows: 2
         columns: 2
@@ -19,10 +20,11 @@ ApplicationWindow {
         anchors.margins: 10
         
         // Grid items (panels) will go here
-    }
+    }*/
 
-    ClockPanel {
-        anchors.centerIn: parent
+    GridContainer {
+        anchors.fill: parent
     }
+Component.onCompleted: console.log("MAIN QML LOADED")
   
 }

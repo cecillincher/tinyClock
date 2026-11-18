@@ -1,6 +1,5 @@
 import QtQuick 2.15
 import QtQuick.Controls 2.15
-import ClockData 1.0
 
 Rectangle {
 
@@ -21,18 +20,23 @@ Rectangle {
 
 
     id: clockPanel
-    width: 300
-    height: 150
+    width: 150
+    height: 75
    //color: hourColors[Math.floor(new Date().getHours() / 2)]
     radius: 10
     border.color: "#555"
 
     Text {
         id: clockText
-        text: ClockData.currentTime
+        //text: ClockData.currentTime
+        text: "Hello from ClockPanel!"
         anchors.centerIn: parent
         font.pixelSize: 48
-        color: "white"
+        color: "black"
     }
+    color: "red";
+    Component.onCompleted: {
+    console.log("ClockPanel created:", clockPanel)
+}
 }
 

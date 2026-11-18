@@ -4,3 +4,5 @@
 /home/clincher/vscode-workspace/tinyClock/build/.qt/rcc/tinyClock_raw_qml_0.qrc
 /ClockDashboard/qml/main.qml
 /ClockDashboard/qml/ClockPanel.qml
+/ClockDashboard/qml/ClockData.qml
+/ClockDashboard/qml/GridContainer.qml

@@ -26,8 +26,9 @@ endif()
 if(QT_DEPLOY_PREFIX STREQUAL "")
     set(QT_DEPLOY_PREFIX .)
 endif()
+get_filename_component(QT_DEPLOY_PREFIX "${QT_DEPLOY_PREFIX}" ABSOLUTE)
 if(NOT QT_DEPLOY_IGNORED_LIB_DIRS)
-    set(QT_DEPLOY_IGNORED_LIB_DIRS "/lib64")
+    set(QT_DEPLOY_IGNORED_LIB_DIRS "/lib64;/lib")
 endif()
 
 # These are internal implementation details. They may be removed at any time.

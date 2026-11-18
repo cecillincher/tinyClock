@@ -23,6 +23,8 @@ qt_add_qml_module(${EXECUTABLE_NAME}
     QML_FILES
         qml/main.qml
         qml/ClockPanel.qml
+        qml/ClockData.qml
+        qml/GridContainer.qml
 )
 target_link_libraries(${EXECUTABLE_NAME} PRIVATE 
         Qt6::Core 
@@ -33,3 +35,11 @@ target_link_libraries(${EXECUTABLE_NAME} PRIVATE
         assimp::assimp
     )
 
+
+
+add_executable(test_clock
+    test_clock.cpp
+    UIClock.cpp
+)
+
+target_link_libraries(test_clock PRIVATE Qt6::Core)

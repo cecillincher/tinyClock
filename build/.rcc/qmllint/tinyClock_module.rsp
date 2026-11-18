@@ -1,6 +1,10 @@
 -I
 /home/clincher/vscode-workspace/tinyClock/build
 -I
+/home/clincher/vscode-workspace/tinyClock/build/ClockDashboard
+-I
+/home/clincher/vscode-workspace/tinyClock/build
+-I
 /usr/lib64/qt6/qml
 --resource
 /home/clincher/vscode-workspace/tinyClock/build/.qt/rcc/qmake_ClockDashboard.qrc
